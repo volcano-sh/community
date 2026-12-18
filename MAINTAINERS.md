@@ -16,6 +16,7 @@ Refer to [community-membership.md](https://github.com/volcano-sh/community/blob/
 | Liang Tang           | [shinytang6](https://github.com/shinytang6)             | Baidu       |
 | Xavier Chang         | [Monokaix](https://github.com/Monokaix)                 | NVIDIA      |
 | Jesse Stutler        | [JesseStutler](https://github.com/JesseStutler)         | Huawei      |
+| Hongcai Ren          | [RainbowMango](https://github.com/RainbowMango)         | Huawei      |
 
 ## Emeritus
 
