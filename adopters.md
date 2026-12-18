@@ -30,7 +30,7 @@ please feel free to add yourself into the following list by a pull request. Ther
 | [QTT Bigdata Infra](https://ir.qutoutiao.net/) |[@yuzhaojing](https://github.com/yuzhaojing) | Evaluation | Spark and AI on K8S. |
 | [4paradigm](http://4paradigm.com/) |[@archlitchi](https://github.com/archlitchi) | Evaluation | device-sharing for third-party devices like (GPU,NPU,MLU),etc. |
 | [IFLYTEK](https://www.iflytek.com/) |[@dongjiang1989](https://github.com/dongjiang1989) | Production | Scheduler & Job Management & JobFlow Management on K8s,etc. |
-| [Kingsoft Cloud](https://www.ksyun.com/) | [@XbaoWu](https://github.com/XbaoWu) | Production | Spark & AI on K8S. |
+| [Kingsoft Cloud](https://www.ksyun.com/) | [@wanggx](https://github.com/wanggx) | Production | Spark & AI on K8S. |
 | [Momenta](https://www.momenta.cn/) | [@houyuting](https://github.com/houyuting) | Production | Use Volcano to run Big data workloads efficiently with Queue/Volcano job, etc. |
 | [Infrawaves](http://infrawaves.com/) | [@buliangjunpp](https://github.com/buliangjunpp) | Production | Leveraging Volcano to run AI/ML workloads efficiently using features like Queues and Volcano Jobs. |
 | [Zoom](https://www.zoom.com/) | [@dafu-wu](chengyi.wu@zoom.com) | Production | Using Volcano to queue/preempt/reclaim jobs in kubeflow. |
@@ -41,3 +41,4 @@ please feel free to add yourself into the following list by a pull request. Ther
 | [SenseTime](https://www.sensetime.com/) | [@kingeasternsun](https://github.com/kingeasternsun) | Production | Using Volcano's gang scheduling, queue management, and HyperNode-based network topology-aware scheduling for workloads including MPI, KubeRay, and LeaderWorkerSet. |
 | [Wordfully](https://wordfully.ai/) | [@vlbaluk](https://github.com/vlbaluk) | Production | Wordfully is an AI writing assistant. We use Volcano to schedule background compute jobs and allocate resources. |
 | [Todea](https://todea.co.kr/) | [@GTRekter](https://github.com/GTRekter) | Evaluation | Benchmarked Volcano's Kthena router against other inference routers for vLLM on Kubernetes ([write-up](https://todea.co.kr/en/blog/inference-routing-benchmark)). |
+| [Zelos](https://www.zelostech.com/) | [@XbaoWu](https://github.com/XbaoWu) | Production | Using Volcano as the scheduler for business data processing, model training, and inference workloads on Kubernetes. |
